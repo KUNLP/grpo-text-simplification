@@ -1,0 +1,30 @@
+[project]
+name = "hclt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.10.1",
+    "bert-score>=0.3.13",
+    "bitsandbytes>=0.47.0",
+    "dotenv>=0.9.9",
+    "evaluate>=0.4.5",
+    "konlpy>=0.6.0",
+    "kss>=6.0.5",
+    "liger-kernel>=0.6.2",
+    "mecab-python3>=1.0.10",
+    "nltk>=3.9.1",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.2",
+    "peft>=0.17.1",
+    "protobuf>=6.32.0",
+    "sentencepiece>=0.2.1",
+    "tiktoken>=0.11.0",
+    "torch>=2.8.0",
+    "tqdm>=4.67.1",
+    "trl>=0.22.1",
+]
+
+[tool.uv.sources]
+trl = { git = "https://github.com/huggingface/trl.git", rev = "main" }
